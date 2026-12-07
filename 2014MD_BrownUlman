@@ -188,7 +188,7 @@ campaignTrail_temp.questions_json = [
         "pk": 641,
         "fields": {
             "priority": 5,
-            "description": "TBD",
+            "description": "In some fantastic luck for your campaign, the National Rifle Association (NRA) has made a last-minute endorsement of Larry Hogan and this may just be what you need to prevent any more voter leakage. How will you use the endorsement to your advantage?",
             "likelihood": 1
         }
     },
@@ -427,7 +427,7 @@ campaignTrail_temp.answers_json = [
         "pk": 4192,
         "fields": {
             "question": 637,
-            "description": "No, lets stay silent on this. If I want to win, I have to stick to my strong points."
+            "description": "Right now Twitter is probably the beating heart of the political world. We should direct our online strategy in this direction, and help connect with voters 150 characters at a time."
         }
     },
     {
@@ -435,7 +435,7 @@ campaignTrail_temp.answers_json = [
         "pk": 4193,
         "fields": {
             "question": 637,
-            "description": "I will tell the voters that I promise not to touch gun control laws or the state’s abortion laws."
+            "description": "This a key part in our campaign, we should specifically try target young people in the more urban areas of our state such as Baltimore and the surrounds of DC. We can use that app they like, uhh – Snapchat."
         }
     },
     {
@@ -443,7 +443,7 @@ campaignTrail_temp.answers_json = [
         "pk": 4194,
         "fields": {
             "question": 637,
-            "description": "Lets say that we will push for a repeal Same-sex marriage, Marijuana criminalisation and go for tougher abortion laws."
+            "description": "Hogan has built all of his momentum off of Facebook, if there is somewhere online we should be targeting, it should be right on his home turf."
         }
     },
     {
@@ -644,14 +644,6 @@ campaignTrail_temp.answers_json = [
         "fields": {
             "question": 626,
             "description": "It is clear that Barack Obama has lied to the American people about his place of birth. We must talk about this in speeches, interviews and commercials."
-        }
-    },
-    {
-        "model": "campaign_trail.answer",
-        "pk": 14769,
-        "fields": {
-            "question": 637,
-            "description": "If the election is close, we may lose solely because of the Libertarian Party's vote share. Maybe we should look at adopting some of their social policies?"
         }
     },
     {
@@ -3315,26 +3307,6 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 14772,
-        "fields": {
-            "answer": 14769,
-            "candidate": 131,
-            "affected_candidate": 132,
-            "global_multiplier": 0.015
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 14773,
-        "fields": {
-            "answer": 14769,
-            "candidate": 133,
-            "affected_candidate": 132,
-            "global_multiplier": 0.04
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
         "pk": 14785,
         "fields": {
             "answer": 14781,
@@ -4617,15 +4589,6 @@ campaignTrail_temp.answer_feedback_json = [
     },
     {
         "model": "campaign_trail.answer_feedback",
-        "pk": 14771,
-        "fields": {
-            "answer": 14769,
-            "candidate": 131,
-            "answer_feedback": "This is actually a very good approach. You may even pick up some democratic supporters."
-        }
-    },
-    {
-        "model": "campaign_trail.answer_feedback",
         "pk": 14782,
         "fields": {
             "answer": 14781,
@@ -4790,8 +4753,8 @@ campaignTrail_temp.answer_feedback_json = [
 
 campaignTrail_temp.candidate_image_url = "https://file.garden/aQrk4ZgQJCx_hnkl/mdfix/0C1WNWg.jpg";
 campaignTrail_temp.running_mate_image_url = "https://file.garden/aQrk4ZgQJCx_hnkl/mdfix/VanbHpb.jpg";
-campaignTrail_temp.candidate_last_name = "Hogan";
-campaignTrail_temp.running_mate_last_name = "Rutherford";
+campaignTrail_temp.candidate_last_name = "Brown";
+campaignTrail_temp.running_mate_last_name = "Ulman";
 
 // [TCT_BANNER_SIGN_START]
 ;(() => {
